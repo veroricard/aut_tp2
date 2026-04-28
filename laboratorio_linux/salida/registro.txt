@@ -1,0 +1,3 @@
+=== REGISTRO DEL SISTEMA ===
+Usuario: root
+Fecha: Mon Apr 27 19:52:13 UTC 2026
